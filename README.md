@@ -4,7 +4,7 @@ A small Preact embed that keeps working on host pages you don't control.
 
 ![The same card on the normal demo page and on the hostile demo page](docs/screenshots/side-by-side.png)
 
-[![CI](https://github.com/fatih255/embed-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih255/embed-sandbox/actions/workflows/ci.yml)
+[![CI](https://github.com/fatih-inci/embed-sandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih-inci/embed-sandbox/actions/workflows/ci.yml)
 
 ## Why this exists
 
