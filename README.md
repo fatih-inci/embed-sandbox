@@ -67,3 +67,7 @@ CI runs the typecheck, both suites and the size budget.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+Made by [Fatih İnci](https://fatihinci.com).
